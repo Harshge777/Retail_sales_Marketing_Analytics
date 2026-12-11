@@ -125,23 +125,11 @@ retail-sales-marketing-analytics/
 
 This project demonstrates an end-to-end analytics workflow, from data preparation and validation to SQL-based business analysis, interactive dashboard development and communicating business insights.
 
-## Power BI Dashboard Preview
 
-### 1. Executive Overview
-![Executive Overview](screenshots/executive_overview.png)
-
-### 2. Sales & Marketing
-![Sales & Marketing](screenshots/sales_marketing.png)
-
-### 3. Customer & Profitability
-![Customer & Profitability](screenshots/customer_profitability.png)
-
-### 4. Product & Regional Analysis
-![Product & Regional Analysis](screenshots/product_regional_analysis.png)
-It also demonstrates practical use of analytical techniques to investigate business performance and identify areas for further investigation.
 
 ## Author
 
 **Data Analytics Portfolio Project**
 
 Technologies: Python | PostgreSQL | Power BI | Pandas | NumPy | Matplotlib
+
