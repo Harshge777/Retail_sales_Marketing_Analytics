@@ -130,16 +130,16 @@ This project demonstrates an end-to-end analytics workflow, from data preparatio
 ## Power BI Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](./screenshots/executive_overview.png)
+![Executive Overview](./screenshot/executive_overview.png)
 
 ### 2. Sales & Marketing
-![Sales & Marketing](./screenshots/sales_marketing.png)
+![Sales & Marketing](./screenshot/sales_marketing.png)
 
 ### 3. Customer & Profitability
-![Customer & Profitability](./screenshots/customer_profitability.png)
+![Customer & Profitability](./screenshot/customer_profitability.png)
 
 ### 4. Product & Regional Analysis
-![Product & Regional Analysis](./screenshots/product_regional_analysis.png)
+![Product & Regional Analysis](./screenshot/product_regional_analysis.png)
 
 ## Author
 
